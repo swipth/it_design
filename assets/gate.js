@@ -1,6 +1,6 @@
 (function () {
-  var STORAGE_KEY = "it_design_auth_v1";
-  var PASSCODE = "414";
+  var STORAGE_KEY = "it_design_auth_v2";
+  var PASSCODE = "112";
 
   function unlock() {
     document.body.classList.remove("is-locked");
